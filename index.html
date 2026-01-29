@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bio-Data Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bio-card">
+      <!-- Profile Image with Live Preview -->
+      <div class="profile-top">
+        <img id="profilePreview" src="default.png" alt="Profile Picture" />
+        <input
+          type="file"
+          id="profile"
+          accept="image/*"
+          onchange="previewImage(event)"
+        />
+      </div>
+
+      <h1 class="title">BIO-DATA FORM</h1>
+
+      <form id="bioForm">
+        <!-- Personal Information -->
+        <section>
+          <h2>Personal Information</h2>
+          <table>
+            <tr>
+              <td><label for="name">Name</label></td>
+              <td>
+                <input
+                  type="text"
+                  id="name"
+                  placeholder="Enter your name"
+                  required
+                />
+              </td>
+            </tr>
+            <tr>
+              <td><label for="dob">Date of Birth</label></td>
+              <td><input type="date" id="dob" required /></td>
+            </tr>
+            <tr>
+              <td><label for="birthtime">Birth Time</label></td>
+              <td><input type="time" id="birthtime" /></td>
+            </tr>
+            <tr>
+              <td><label for="birthplace">Birth Place</label></td>
+              <td><input type="text" id="birthplace" /></td>
+            </tr>
+            <tr>
+              <td><label for="weight">Weight</label></td>
+              <td><input type="text" id="weight" /></td>
+            </tr>
+            <tr>
+              <td><label for="height">Height</label></td>
+              <td><input type="text" id="height" /></td>
+            </tr>
+            <tr>
+              <td><label for="religion">Religion</label></td>
+              <td><input type="text" id="religion" /></td>
+            </tr>
+            <tr>
+              <td><label for="education">Education</label></td>
+              <td><input type="text" id="education" /></td>
+            </tr>
+            <tr>
+              <td><label for="occupation">Occupation</label></td>
+              <td><input type="text" id="occupation" /></td>
+            </tr>
+          </table>
+        </section>
+
+        <!-- Family Background -->
+        <section>
+          <h2>Family Background</h2>
+          <table>
+            <tr>
+              <td><label for="fatherName">Father's Name</label></td>
+              <td><input type="text" id="fatherName" /></td>
+            </tr>
+            <tr>
+              <td><label for="fatherOcc">Father's Occupation</label></td>
+              <td><input type="text" id="fatherOcc" /></td>
+            </tr>
+            <tr>
+              <td><label for="motherName">Mother's Name</label></td>
+              <td><input type="text" id="motherName" /></td>
+            </tr>
+            <tr>
+              <td><label for="motherOcc">Mother's Occupation</label></td>
+              <td><input type="text" id="motherOcc" /></td>
+            </tr>
+            <tr>
+              <td><label for="siblings">Siblings</label></td>
+              <td>
+                <input
+                  type="text"
+                  id="siblings"
+                  placeholder="Brother / Sister details"
+                />
+              </td>
+            </tr>
+          </table>
+        </section>
+
+        <!-- Contact Details -->
+        <section>
+          <h2>Contact Details</h2>
+          <table>
+            <tr>
+              <td><label for="address">Address</label></td>
+              <td>
+                <textarea
+                  id="address"
+                  rows="2"
+                  placeholder="Enter your address"
+                ></textarea>
+              </td>
+            </tr>
+            <tr>
+              <td><label for="mobile">Mobile No</label></td>
+              <td><input type="tel" id="mobile" /></td>
+            </tr>
+            <tr>
+              <td><label for="email">Email</label></td>
+              <td><input type="email" id="email" /></td>
+            </tr>
+          </table>
+        </section>
+
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </body>
+</html>
