@@ -3,129 +3,178 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Bio-Data Form</title>
+    <title>Matrimonial Bio-Data</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <div class="bio-card">
-      <!-- Profile Image with Live Preview -->
+      <h1 class="title">MATRIMONIAL BIO-DATA</h1>
+      <!-- Profile Image -->
       <div class="profile-top">
-        <img id="profilePreview" src="default.png" alt="Profile Picture" />
-        <input
-          type="file"
-          id="profile"
-          accept="image/*"
-          onchange="previewImage(event)"
+        <img
+          id="profilePreview"
+          src="./IMG_20250417_140421_854.JPG"
+          alt="Profile Picture"
         />
+        <input type="file" accept="image/*" />
       </div>
 
-      <h1 class="title">BIO-DATA FORM</h1>
-
-      <form id="bioForm">
+      <form>
         <!-- Personal Information -->
         <section>
           <h2>Personal Information</h2>
           <table>
             <tr>
-              <td><label for="name">Name</label></td>
+              <td>Name</td>
+              <td><input type="text" required /></td>
+            </tr>
+            <tr>
+              <td>Date of Birth</td>
+              <td><input type="date" required /></td>
+            </tr>
+            <tr>
+              <td>Age</td>
+              <td><input type="number" /></td>
+            </tr>
+            <tr>
+              <td>Gender</td>
               <td>
-                <input
-                  type="text"
-                  id="name"
-                  placeholder="Enter your name"
-                  required
-                />
+                <select>
+                  <option>Male</option>
+                  <option>Female</option>
+                </select>
               </td>
             </tr>
             <tr>
-              <td><label for="dob">Date of Birth</label></td>
-              <td><input type="date" id="dob" required /></td>
+              <td>Marital Status</td>
+              <td>
+                <select>
+                  <option>Never Married</option>
+                  <option>Divorced</option>
+                  <option>Widowed</option>
+                </select>
+              </td>
             </tr>
             <tr>
-              <td><label for="birthtime">Birth Time</label></td>
-              <td><input type="time" id="birthtime" /></td>
+              <td>Height</td>
+              <td><input type="text" placeholder="e.g. 5'7&quot;" /></td>
             </tr>
             <tr>
-              <td><label for="birthplace">Birth Place</label></td>
-              <td><input type="text" id="birthplace" /></td>
+              <td>Weight</td>
+              <td><input type="text" /></td>
             </tr>
             <tr>
-              <td><label for="weight">Weight</label></td>
-              <td><input type="text" id="weight" /></td>
+              <td>Blood Group</td>
+              <td><input type="text" /></td>
             </tr>
             <tr>
-              <td><label for="height">Height</label></td>
-              <td><input type="text" id="height" /></td>
+              <td>Religion</td>
+              <td><input type="text" /></td>
             </tr>
             <tr>
-              <td><label for="religion">Religion</label></td>
-              <td><input type="text" id="religion" /></td>
-            </tr>
-            <tr>
-              <td><label for="education">Education</label></td>
-              <td><input type="text" id="education" /></td>
-            </tr>
-            <tr>
-              <td><label for="occupation">Occupation</label></td>
-              <td><input type="text" id="occupation" /></td>
+              <td>Nationality</td>
+              <td><input type="text" /></td>
             </tr>
           </table>
         </section>
 
-        <!-- Family Background -->
+        <!-- Education & Career -->
         <section>
-          <h2>Family Background</h2>
+          <h2>Education & Career</h2>
           <table>
             <tr>
-              <td><label for="fatherName">Father's Name</label></td>
-              <td><input type="text" id="fatherName" /></td>
+              <td>Highest Qualification</td>
+              <td><input type="text" /></td>
             </tr>
             <tr>
-              <td><label for="fatherOcc">Father's Occupation</label></td>
-              <td><input type="text" id="fatherOcc" /></td>
+              <td>Profession</td>
+              <td><input type="text" /></td>
             </tr>
             <tr>
-              <td><label for="motherName">Mother's Name</label></td>
-              <td><input type="text" id="motherName" /></td>
+              <td>Organization</td>
+              <td><input type="text" /></td>
             </tr>
             <tr>
-              <td><label for="motherOcc">Mother's Occupation</label></td>
-              <td><input type="text" id="motherOcc" /></td>
+              <td>Monthly Income</td>
+              <td><input type="text" /></td>
+            </tr>
+          </table>
+        </section>
+
+        <!-- Family Details -->
+        <section>
+          <h2>Family Details</h2>
+          <table>
+            <tr>
+              <td>Father's Name</td>
+              <td><input type="text" /></td>
             </tr>
             <tr>
-              <td><label for="siblings">Siblings</label></td>
+              <td>Father's Occupation</td>
+              <td><input type="text" /></td>
+            </tr>
+            <tr>
+              <td>Mother's Name</td>
+              <td><input type="text" /></td>
+            </tr>
+            <tr>
+              <td>Mother's Occupation</td>
+              <td><input type="text" /></td>
+            </tr>
+            <tr>
+              <td>Siblings</td>
+              <td><input type="text" /></td>
+            </tr>
+            <tr>
+              <td>Family Type</td>
               <td>
-                <input
-                  type="text"
-                  id="siblings"
-                  placeholder="Brother / Sister details"
-                />
+                <select>
+                  <option>Nuclear</option>
+                  <option>Joint</option>
+                </select>
               </td>
             </tr>
           </table>
         </section>
 
-        <!-- Contact Details -->
+        <!-- Contact Information -->
         <section>
-          <h2>Contact Details</h2>
+          <h2>Contact Information</h2>
           <table>
             <tr>
-              <td><label for="address">Address</label></td>
-              <td>
-                <textarea
-                  id="address"
-                  rows="2"
-                  placeholder="Enter your address"
-                ></textarea>
-              </td>
+              <td>Present Address</td>
+              <td><textarea rows="2"></textarea></td>
             </tr>
             <tr>
-              <td><label for="mobile">Mobile No</label></td>
-              <td><input type="tel" id="mobile" /></td>
+              <td>Mobile Number</td>
+              <td><input type="tel" /></td>
             </tr>
             <tr>
-              <td><label for="email">Email</label></td>
-              <td><input type="email" id="email" /></td>
+              <td>Email</td>
+              <td><input type="email" /></td>
+            </tr>
+          </table>
+        </section>
+
+        <!-- Partner Preference -->
+        <section>
+          <h2>Partner Preference</h2>
+          <table>
+            <tr>
+              <td>Preferred Age Range</td>
+              <td><input type="text" placeholder="e.g. 22 - 28" /></td>
+            </tr>
+            <tr>
+              <td>Preferred Height</td>
+              <td><input type="text" /></td>
+            </tr>
+            <tr>
+              <td>Education</td>
+              <td><input type="text" /></td>
+            </tr>
+            <tr>
+              <td>Other Expectations</td>
+              <td><textarea rows="2"></textarea></td>
             </tr>
           </table>
         </section>
